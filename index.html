@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>余光助手 GLANCE · 隐私政策与技术支持 | Privacy Policy &amp; Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8f9fb;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --accent: #ff5a1f;
+      --accent-soft: rgba(255, 90, 31, 0.10);
+      --ok: #15803d;
+      --ok-soft: rgba(21, 128, 61, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #07080a;
+        --card: #11141a;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --border: #1f2430;
+        --accent: #ff6b35;
+        --accent-soft: rgba(255, 107, 53, 0.14);
+        --ok: #4ade80;
+        --ok-soft: rgba(74, 222, 128, 0.12);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .dial-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #000;
+      border: 2px solid var(--accent);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 16px rgba(255, 90, 31, 0.22);
+    }
+    .dial-icon span {
+      width: 12px;
+      height: 2px;
+      background: var(--accent);
+      transform: rotate(-35deg);
+      border-radius: 2px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .subtitle {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      background: var(--card);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-btn[aria-pressed="true"] {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0 4px;
+    }
+    .pill {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--ok-soft);
+      color: var(--ok);
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 17px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h2::before {
+      content: "";
+      width: 4px;
+      height: 16px;
+      border-radius: 2px;
+      background: var(--accent);
+      display: inline-block;
+    }
+    h3 {
+      margin: 16px 0 6px;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    p { margin: 8px 0; color: var(--text); font-size: 14.5px; }
+    ul { margin: 8px 0; padding-left: 20px; font-size: 14.5px; }
+    li { margin: 6px 0; }
+    .muted { color: var(--muted); font-size: 13.5px; }
+    .contact-box {
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 12px;
+      font-size: 14.5px;
+    }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="zh"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="dial-icon" aria-hidden="true"><span></span></div>
+        <div>
+          <h1 data-lang="zh">余光助手（GLANCE）</h1>
+          <h1 data-lang="en">GLANCE Assistant</h1>
+          <p class="subtitle" data-lang="zh">余光刻度 GLANCE 车载圆形仪表伴侣 · 隐私政策与技术支持</p>
+          <p class="subtitle" data-lang="en">Companion App for GLANCE Circular Automotive Gauge · Privacy Policy &amp; Support</p>
+        </div>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button id="btn-zh" class="lang-btn" type="button" aria-pressed="true" onclick="setLang('zh')">简体中文</button>
+        <button id="btn-en" class="lang-btn" type="button" aria-pressed="false" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- ==================== CHINESE ==================== -->
+    <main data-lang="zh">
+      <section class="card">
+        <h2>隐私承诺概览</h2>
+        <p><strong>余光助手</strong>（以下简称“本应用”）是专为<strong>余光刻度 GLANCE 车载圆形仪表</strong>打造的 iPhone 伴侣应用。我们高度重视您的个人隐私，本应用从设计之初即坚持<strong>纯本地处理、零云端收集</strong>原则：</p>
+        <div class="pill-row">
+          <span class="pill">无需注册/登录账号</span>
+          <span class="pill">不收集个人身份信息</span>
+          <span class="pill">无自建云端数据上传</span>
+          <span class="pill">无广告与第三方追踪 SDK</span>
+          <span class="pill">无应用内购买/订阅</span>
+        </div>
+        <p class="muted" style="margin-top: 12px;">生效日期：2026 年 12 月 12 日 · 适用应用标识：<code>com.akenlee.glance</code></p>
+      </section>
+
+      <section class="card">
+        <h2>一、系统权限使用说明</h2>
+        <p>为实现与车内圆表的实时协同，本应用仅在您明确授权后调用以下 iOS 系统能力，且所有数据均仅在您的 iPhone 本地实时运算，不向任何开发者服务器上传或保存：</p>
+        <ul>
+          <li><strong>蓝牙权限（含后台蓝牙连接）</strong>：用于扫描、连接并维持与您车内「余光刻度 GLANCE 车载圆形仪表」的近距离无线通信，实现自动对时、深浅表盘外观偏好同步、导航转向推送及海拔/气压/坡度数据交换。</li>
+          <li><strong>定位权限（使用期间及始终允许，含后台定位）</strong>：用于配合苹果原生地图完成地点搜索、路线规划、导航指引，以及读取当前海拔与行进航向；启用后台定位是为了在您锁屏或切换界面行车时，仍能持续向车内圆表发送前方路口转向、距离与路名提示，避免驾驶分心。本应用不记录、不上传您的历史行程轨迹。</li>
+          <li><strong>运动与健身 / 气压计权限</strong>：仅用于读取 iPhone 内置气压传感器提供的实时大气压（hPa）及融合海拔数据，以便在手机端展示并同步至车内圆表。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>二、数据存储、共享与诊断日志</h2>
+        <ul>
+          <li><strong>无云端收集与共享</strong>：开发者不设立任何用于收集用户隐私数据的后台服务器，不会收集您的姓名、手机号、位置轨迹或设备识别码，亦不会向任何第三方出售、出租或共享您的数据。</li>
+          <li><strong>本地偏好设置</strong>：您的外观偏好、历史蓝牙连接配置仅保存在您的 iPhone 本地系统存储中，卸载应用后即自动清除。</li>
+          <li><strong>主动式诊断日志</strong>：本应用内置“诊断日志一键复制”功能，仅在您遇到连接异常并<strong>主动点击复制</strong>时生成纯文本状态摘要供您自行发送给售后排查，绝不会在后台静默上传。</li>
+          <li><strong>第三方系统服务</strong>：地图搜索与路线规划由苹果系统自带的 Apple Maps（MapKit）提供，相关数据处理遵循苹果公司隐私政策。</li>
+        </ul>
+      </section>
+
+      <section class="card" id="support-zh">
+        <h2>三、技术支持与联系我们</h2>
+        <p>如您在使用「余光助手」或「余光刻度 GLANCE 车载圆形仪表」时遇到任何连接、导航、对时或功能建议，欢迎随时联系我们，我们将在 1–2 个工作日内回复：</p>
+        <ul>
+          <li><strong>常见排查</strong>：请确保 iPhone 系统蓝牙已开启，并在「设置 → 余光助手」中允许蓝牙权限；如需锁屏持续导航投屏，请将定位权限设为「始终」。</li>
+          <li><strong>无硬件体验</strong>：即使暂未连接车内仪表，您也可直接在应用内体验「模拟导航」与「气压海拔仪」功能。</li>
+          <li><strong>日志反馈</strong>：在应用内点击「复制诊断日志」后粘贴至邮件发送给我们，可大幅加快排查效率。</li>
+        </ul>
+        <div class="contact-box">
+          <strong>开发者与技术支持邮箱：</strong><a href="mailto:87390769@qq.com">87390769@qq.com</a><br />
+          <strong>官方域名：</strong>glanceapp.cn
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== ENGLISH ==================== -->
+    <main data-lang="en">
+      <section class="card">
+        <h2>Privacy Summary</h2>
+        <p><strong>GLANCE Assistant</strong> is the official iPhone companion app for the <strong>GLANCE Circular Automotive Gauge</strong>. Your privacy is built into the architecture from day one—all processing happens locally on your iPhone with <strong>zero cloud data collection</strong>:</p>
+        <div class="pill-row">
+          <span class="pill">No Account Required</span>
+          <span class="pill">No Personal Data Collected</span>
+          <span class="pill">No Cloud Uploads</span>
+          <span class="pill">No Ads or Tracking SDKs</span>
+          <span class="pill">No In-App Purchases</span>
+        </div>
+        <p class="muted" style="margin-top: 12px;">Effective Date: December 12, 2026 · Bundle Identifier: <code>com.akenlee.glance</code></p>
+      </section>
+
+      <section class="card">
+        <h2>1. Permissions &amp; On-Device Usage</h2>
+        <p>With your explicit permission, GLANCE Assistant uses the following iOS capabilities strictly for real-time local operation and direct communication with your in-vehicle gauge:</p>
+        <ul>
+          <li><strong>Bluetooth (including Background Bluetooth Central)</strong>: Scans for and connects directly to your GLANCE Circular Automotive Gauge to synchronize time, display appearance preferences, turn-by-turn navigation prompts, and live telemetry.</li>
+          <li><strong>Location (When In Use &amp; Always, including Background Location)</strong>: Powers place search, route planning, turn-by-turn navigation guidance via Apple MapKit, as well as live altitude and heading. Background location ensures uninterrupted navigation prompts to the gauge while your iPhone screen is locked during driving. No location history is stored on or uploaded to any developer server.</li>
+          <li><strong>Motion &amp; Fitness (Barometer)</strong>: Reads real-time barometric pressure (hPa) and fused altitude from your iPhone hardware sensor for local display and gauge sync.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>2. Data Storage, Sharing &amp; Diagnostics</h2>
+        <ul>
+          <li><strong>Zero Server Collection</strong>: We do not operate backend servers to collect, store, sell, or share any personal information, location traces, or device identifiers.</li>
+          <li><strong>Local Preferences Only</strong>: App settings remain solely on your device and are removed when the app is uninstalled.</li>
+          <li><strong>User-Initiated Diagnostic Logs</strong>: Diagnostic text is generated only when you explicitly tap "Copy Diagnostic Log" to share with support; nothing is ever transmitted automatically.</li>
+          <li><strong>System Map Services</strong>: Map search and routing are provided by Apple Maps (MapKit) in accordance with Apple's Privacy Policy.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="support-en">
+        <h2>3. Technical Support &amp; Contact</h2>
+        <p>If you have any questions about GLANCE Assistant or your GLANCE Circular Automotive Gauge, please reach out and we will respond within 1–2 business days:</p>
+        <ul>
+          <li><strong>Quick Checks</strong>: Ensure Bluetooth is enabled on iPhone and granted to GLANCE Assistant in iOS Settings. For locked-screen navigation projection, allow "Always" Location access.</li>
+          <li><strong>Standalone Preview</strong>: You can try built-in Simulated Navigation and the Barometer/Altimeter view directly on iPhone even without a paired gauge.</li>
+        </ul>
+        <div class="contact-box">
+          <strong>Support &amp; Privacy Email:</strong> <a href="mailto:87390769@qq.com">87390769@qq.com</a><br />
+          <strong>Website:</strong> glanceapp.cn
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 余光刻度 GLANCE · All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const isEn = lang === 'en';
+      document.body.classList.toggle('en', isEn);
+      document.documentElement.lang = isEn ? 'en' : 'zh-CN';
+      document.getElementById('btn-zh').setAttribute('aria-pressed', String(!isEn));
+      document.getElementById('btn-en').setAttribute('aria-pressed', String(isEn));
+    }
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('zh')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
